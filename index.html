@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>ASTRAL NOËL · 极光星河圣诞树</title>
+  <title>Merry Christmas, 爆米花</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Great+Vibes&family=Noto+Serif+SC:wght@400;600&display=swap" rel="stylesheet" />
@@ -4304,7 +4304,7 @@ window.AstralEngine = (function () {
     const raw = (window.location.hash || '').replace(/^#/, '');
     const params = new URLSearchParams(raw);
     return {
-      to: params.get('to') || '三角龙',
+      to: params.get('to') || '爆米花',
       from: params.get('from') || '',
       year: params.get('year') || '2026',
       msg: params.get('msg') || 'Merry Christmas',
@@ -4390,7 +4390,7 @@ window.AstralEngine = (function () {
       if (from) {
         elGreetingDed.innerHTML = `<span class="dot">·</span> 送给 ${escapeHtml(to)} <span class="dot">·</span> 来自 ${escapeHtml(from)} <span class="dot">·</span>`;
       } else {
-        const name = to || '三角龙';
+        const name = to || '爆米花';
         elGreetingDed.innerHTML = `<span class="dot">·</span> 送给 ${escapeHtml(name)} <span class="dot">·</span> 愿这个冬天的星光与温柔，都刚好落在你身边。`;
       }
 
