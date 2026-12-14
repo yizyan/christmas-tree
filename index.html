@@ -4305,7 +4305,7 @@ window.AstralEngine = (function () {
     const params = new URLSearchParams(raw);
     return {
       to: params.get('to') || '爆米花',
-      from: params.get('from') || '',
+      from: params.get('from') || '子曜',
       year: params.get('year') || '2026',
       msg: params.get('msg') || 'Merry Christmas',
       theme: params.get('theme') || 'aurora',
@@ -4388,7 +4388,7 @@ window.AstralEngine = (function () {
       const to = (cfg.to || '').trim();
       const from = (cfg.from || '').trim();
       if (from) {
-        elGreetingDed.innerHTML = `<span class="dot">·</span> 送给 ${escapeHtml(to)} <span class="dot">·</span> 来自 ${escapeHtml(from)} <span class="dot">·</span>`;
+        elGreetingDed.innerHTML = `<span class="dot">·</span> 送给 ${escapeHtml(to)} <span class="dot">·</span> 来自 ${escapeHtml(from)} <span class="dot">·</span> 愿这个冬天的星光与温柔，都刚好落在你身边。`;
       } else {
         const name = to || '爆米花';
         elGreetingDed.innerHTML = `<span class="dot">·</span> 送给 ${escapeHtml(name)} <span class="dot">·</span> 愿这个冬天的星光与温柔，都刚好落在你身边。`;
